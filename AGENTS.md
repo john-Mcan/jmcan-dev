@@ -108,10 +108,9 @@ teléfono, fuera de la home, el header no las muestra).
 - **El nombre** (`src/data/site.ts`): a la vista, «John Moya» (`name`); en los avisos de
   derechos y como `name` del `Person`, el completo (`legalName`, el de `LICENSE`), con el visible y
   el alias del dominio, «John Mcan», como `alternateName`.
-- **El H1 de la home** lleva, chicos, el nombre y el oficio (`hero.kicker`) y, en grande, el
-  titular (`hero.title`, en dos líneas): buscadores y lectores de pantalla leen «John Moya,
-  full-stack developer. Desarrollemos tu idea» (el oficio va en inglés también en español:
-  «desarrollador» encima de «Desarrollemos» se repetía).
+- **El H1 de la home** lleva, chico, el saludo (`hero.kicker`) y, en grande, el titular
+  (`hero.title`, en dos líneas): buscadores y lectores de pantalla leen «Hola, mi nombre es John.
+  Desarrollemos tu idea». El oficio queda en el `<title>`, la descripción y el `Person`.
 - **Tarjetas para compartir** (`/og/<ruta>.png`; la home, `/og/index.png`): los datos salen de
   `src/pages/og/cards.json.ts` y `src/integrations/og-images.ts` las pinta en Node al terminar el
   build (con `@napi-rs/canvas`, solo de desarrollo: el prerender corre en workerd), usando los

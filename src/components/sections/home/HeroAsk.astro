@@ -1,7 +1,7 @@
 ---
 /**
- * El llamado del hero: primero «Ver proyectos», el principal, con la disponibilidad;
- * debajo, una pregunta con un campo que lleva a /contacto con el mensaje ya escrito
+ * El llamado del hero: primero «Ver proyectos», el principal; lejos, debajo (es otro
+ * camino), una pregunta con un campo que lleva a /contacto con el mensaje ya escrito
  * (`?m=`, lo lee `ContactForm`). La pregunta rota tecla a tecla (`hero.asks`), como
  * el prompt del header, y cada una cambia el ejemplo del input; la última trae un
  * enlace a la radio. Todo es isla, y los recuadros son transparentes (`.live-open`
@@ -20,16 +20,10 @@ const asks = t.hero.asks
 const [first] = asks
 ---
 
-<div class="live-open flex flex-col items-start gap-10 sm:gap-12">
-  <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
-    <Button href={pathFor(locale, 'projects')} variant="primary">
-      {t.hero.ctaProjects}
-    </Button>
-    <p class="text-muted flex items-center gap-3 text-sm" data-grid-island>
-      <span class="signal-dot" aria-hidden="true"></span>
-      {t.hero.status}
-    </p>
-  </div>
+<div class="ask-stack live-open flex flex-col items-start">
+  <Button href={pathFor(locale, 'projects')} variant="primary">
+    {t.hero.ctaProjects}
+  </Button>
   <form class="w-full" action={pathFor(locale, 'contact')} method="get" data-hero-ask>
     <label for="hero-ask" class="ask font-pixel text-d1" data-grid-island>
       {/* Todas las preguntas, invisibles en la misma celda: reservan el alto de la más larga. */}
@@ -69,6 +63,10 @@ const [first] = asks
 </div>
 
 <style>
+  /* Lejos de «Ver proyectos»: el espacio lo pone el hero (`--hero-gap-ask`). */
+  .ask-stack {
+    gap: var(--hero-gap-ask, 3.5rem);
+  }
   .ask {
     display: block;
     width: fit-content;

@@ -44,11 +44,8 @@ export const es = {
     upProjects: 'Volver a proyectos',
   },
   hero: {
-    /**
-     * Arriba del titular, chico y dentro del H1: quién y qué. `{name}` sale de `SITE.name`.
-     * En inglés también aquí: «desarrollador» encima de «Desarrollemos» se repetía.
-     */
-    kicker: '{name}, full-stack developer',
+    /** Arriba del titular, chico y dentro del H1: el saludo, con el nombre de pila. */
+    kicker: 'Hola, mi nombre es John',
     /** El titular, en dos líneas. */
     title: ['Desarrollemos', 'tu idea'] satisfies [string, string],
     lead: 'Construyo productos web y aplicaciones completas, del modelo de datos a la interfaz.',
@@ -71,7 +68,6 @@ export const es = {
     ] satisfies [HeroAsk, ...HeroAsk[]],
     askSubmit: 'Enviar',
     ctaProjects: 'Ver proyectos',
-    status: 'Disponibilidad inmediata',
   },
   projects: {
     featuredTitle: 'Proyectos seleccionados',
@@ -123,6 +119,8 @@ export const es = {
     title: 'Contacto',
     lead: 'Cuéntame qué quieres construir. Leo cada mensaje y respondo en menos de 24 horas.',
     direct: 'También puedes escribirme directo:',
+    /** La disponibilidad, junto al punto ámbar. */
+    status: 'Disponibilidad inmediata',
     name: 'Nombre',
     email: 'Correo',
     message: 'Mensaje',

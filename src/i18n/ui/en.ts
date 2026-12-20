@@ -30,7 +30,7 @@ export const en: Dictionary = {
     upProjects: 'Back to projects',
   },
   hero: {
-    kicker: '{name}, full-stack developer',
+    kicker: 'Hi, my name is John',
     title: ["Let's build", 'your idea'],
     lead: 'I build complete web products and apps, from the data model to the interface.',
     asks: [
@@ -47,7 +47,6 @@ export const en: Dictionary = {
     ],
     askSubmit: 'Send',
     ctaProjects: 'See projects',
-    status: 'Available now',
   },
   projects: {
     featuredTitle: 'Selected projects',
@@ -93,6 +92,7 @@ export const en: Dictionary = {
     title: 'Contact',
     lead: 'Tell me what you want to build. I read every message and reply within 24 hours.',
     direct: 'You can also email me directly:',
+    status: 'Available now',
     name: 'Name',
     email: 'Email',
     message: 'Message',

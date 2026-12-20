@@ -110,7 +110,7 @@ export async function llmsFull(): Promise<string[]> {
         '',
         urlFor(locale, { key: 'home' }),
         '',
-        `${fill(t.hero.kicker, { name: SITE.name })}. ${t.hero.lead}`,
+        `${t.hero.kicker}. ${t.hero.lead}`,
         '',
         `- ${SITE.jobTitle[locale]}`,
         `- ${t.contact.email}: ${SITE.email}`,
