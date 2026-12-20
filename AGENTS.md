@@ -120,7 +120,10 @@ teléfono, fuera de la home, el header no las muestra).
   `routes.ts` (los segmentos cambian entre idiomas).
 - **robots.txt, llms.txt y llms-full.txt** se generan (`src/pages/*.txt.ts`, `src/lib/llms.ts`).
   Política: buscadores y asistentes de IA leen y citan; los rastreadores que entrenan modelos no
-  entran (`Content-Signal: ai-train=no`); los agentes de IA no bajan `/_astro/` (código y estilos).
+  entran (`Content-Signal: ai-train=no`, el grupo `__usage_ai-training` con `Disallow: /` y
+  Google-Extended bloqueado); los agentes de IA no bajan `/_astro/` (código y estilos). El
+  bloqueo de bots de IA de Cloudflare (AI Crawl Control) debe coincidir con el robots.txt; y si
+  se enciende «Markdown for Agents», su `Content-Signal` por defecto dice `ai-train=yes`.
   Cloudflare sirve los `.txt` sin charset: `public/_headers` se lo pone a los de llms (robots.txt
   ya lo trae). El HTML también llega sin charset: vale el `<meta charset>`, por eso debe quedar en
   los primeros 1024 bytes.
