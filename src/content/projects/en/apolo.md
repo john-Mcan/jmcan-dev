@@ -12,7 +12,7 @@ links:
   live: https://apolo.johnmcan.dev/en
 shots:
   - src: ../shots/apolo/landing.jpg
-    alt: 'Apolo landing page with the headline “Dilo una vez. Apolo se encarga del resto.” (Say it once. Apolo handles the rest), “Solicitar acceso” (Request access) and “Ingresar” (Sign in) buttons, and the note “En piloto privado · Español e inglés”. On the right, the glowing blue orb with its pill eyes beside a sample voice exchange on pending tasks and tabs for Tasks, Memory, Messages and Calls.'
+    alt: 'Apolo landing page with the headline “Tu equipo conectado en una sola voz” (Your team, connected in a single voice), “Solicitar acceso” (Request access) and “Ingresar” (Sign in) buttons, and the note “En piloto privado · Español e inglés”. On the right, the glowing blue orb with its pill eyes beside a sample voice exchange about when a launch was moved, and tabs for Tasks, Memory, Messages and Calls.'
     caption: 'The landing page at apolo.johnmcan.dev, showing the orb and a sample voice exchange.'
 ---
 

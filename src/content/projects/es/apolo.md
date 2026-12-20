@@ -12,7 +12,7 @@ links:
   live: https://apolo.johnmcan.dev/es
 shots:
   - src: ../shots/apolo/landing.jpg
-    alt: 'Landing de Apolo con el título «Dilo una vez. Apolo se encarga del resto.», los botones «Solicitar acceso» e «Ingresar» y el aviso «En piloto privado · Español e inglés». A la derecha, el orbe azul con sus ojos luminosos junto a un ejemplo de diálogo sobre tareas pendientes y las pestañas Tareas, Memoria, Mensajes y Llamadas.'
+    alt: 'Landing de Apolo con el título «Tu equipo conectado en una sola voz», los botones «Solicitar acceso» e «Ingresar» y el aviso «En piloto privado · Español e inglés». A la derecha, el orbe azul con sus ojos luminosos junto a un ejemplo de diálogo («¿En qué quedó la fecha del lanzamiento?», «Se movió al 12 de enero. Lo decidió Daniel ayer.») y las pestañas Tareas, Memoria, Mensajes y Llamadas.'
     caption: 'La landing en apolo.johnmcan.dev, con el orbe y un ejemplo de interacción por voz.'
 ---
 
